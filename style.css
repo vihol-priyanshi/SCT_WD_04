@@ -1,0 +1,143 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* GITHUB DARK THEME INSPIRED */
+body {
+  font-family: "Segoe UI", "Roboto Mono", monospace;
+  background-color: #0d1117;
+  color: #c9d1d9;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 10px;
+}
+
+/* MAIN CONTAINER */
+.container {
+  background-color: #161b22;
+  width: 100%;
+  max-width: 550px;
+  border-radius: 10px;
+  padding: 25px;
+  box-shadow: 0px 0px 20px rgba(0, 255, 90, 0.1);
+}
+
+/* TITLE */
+h1 {
+  text-align: center;
+  color: #58a6ff;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+/* INPUT AREA */
+.input-area {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.input-area input,
+button {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #30363d;
+  background-color: #0d1117;
+  color: #c9d1d9;
+  font-size: 15px;
+  transition: all 0.2s ease-in-out;
+}
+
+#taskInput {
+  flex: 1;
+}
+
+#taskDateTime {
+  flex-basis: 40%;
+}
+
+#addBtn {
+  background-color: #238636;
+  border: none;
+  color: #ffffff;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#addBtn:hover {
+  background-color: #2ea043;
+  transform: scale(1.03);
+}
+
+/* TASK LIST */
+ul {
+  list-style: none;
+  margin-top: 20px;
+}
+
+li {
+  background-color: #0d1117;
+  border: 1px solid #30363d;
+  margin-bottom: 10px;
+  padding: 12px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  transition: 0.2s;
+}
+
+li:hover {
+  background-color: #161b22;
+}
+
+li.completed span {
+  text-decoration: line-through;
+  color: #6e7681;
+}
+
+/* DATE TEXT */
+li small {
+  color: #8b949e;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+/* TASK BUTTONS */
+.task-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.task-buttons button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  transition: transform 0.2s;
+  color: #c9d1d9;
+}
+
+.task-buttons button:hover {
+  transform: scale(1.2);
+  color: #58a6ff;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .input-area {
+    flex-direction: column;
+  }
+  .input-area input,
+  #addBtn {
+    width: 100%;
+  }
+}
+
